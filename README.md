@@ -43,6 +43,26 @@ house-price-prediction/
     ├── package.json
     └── vite.config.ts
 
+⚙️ Setup & Installation Instructions
+
+cd house-price-prediction
+
+Backend Setup
+Navigate to the backend directory and install dependencies:
+pip install fastapi uvicorn pandas scikit-learn pydantic pydantic-settings
+
+Run the FastAPI server using Uvicorn:
+uvicorn main:app --reload
+
+Frontend Setup
+1-Navigate to the frontend directory:
+cd frontend
+2-Install dependencies:
+npm install
+3-Run the development server:
+npm run dev
+The frontend will typically run at http://localhost:5173.
+
 
 💡 Usage
 Open your browser and go to the frontend development URL.
